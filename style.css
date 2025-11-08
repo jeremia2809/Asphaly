@@ -1,0 +1,969 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Freeman", sans-serif;
+    background-color: #ff007b;
+}
+
+#header {
+    /* ubah agar header dalam 1 baris */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* atasbawah, kirikanan */
+    padding: 30px 80px;
+    background-color: #ff007b;
+    /* dari x, y, radius */
+    /* box shadow digunakan untuk menambahkan bayangan dibawah navbar */
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.5);
+    z-index: 999;
+    position: sticky;
+    top: 0;
+    left: 0;
+}
+
+#header a img {
+    width: 100%;
+}
+
+#navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#navbar li {
+    list-style: none;
+    padding: 0 20px;
+    position: relative;
+}
+
+#navbar li a {
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1a1a1a;
+    transition: 0.3s ease;
+}
+
+#navbar li a:hover, 
+#navbar li a.active {
+    color: #ffffff;
+}
+
+#navbar li a.active::after,
+#navbar li a:hover::after {
+    background: #ffffff;
+    position: absolute;
+}
+
+#mobile {
+    display: none;
+    align-items: center;
+}
+
+#close {
+    display: none;
+}
+
+/* home */
+
+.container {
+    background-image: url('./Assets/banner.jpg');
+    height: 490px;
+    display: flex;
+    flex-direction: column;
+    background-size: cover;
+    background-position: center;
+    justify-content: end;
+    padding: 50px;
+}
+
+.container h1 {
+    color: white;
+    margin: 10px 0;
+    font-size: 60px;
+    margin-left: 60px;
+} 
+
+.container h1 span{
+    color: #ff007b;
+} 
+
+.container p {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 25px;
+    margin-left: 60px;
+} 
+
+.button-container {
+    display: flex;
+    gap: 20px;
+    margin-top: 10px;
+    margin-left: 60px;
+    margin-bottom: 30px;
+}
+
+.button-container a {
+    /* background-color: white; */
+    padding: 15px 50px;
+    text-decoration: none;
+    color: white;
+    border: 1px solid white;
+    border-radius: 2px;
+}
+
+.button-container a:hover {
+    background-color: #ff007b;
+    transition: 0.5s ease;
+}
+
+.asphatl-home {
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+    margin: 30px 30px;
+    justify-content: center;
+    color: white;
+}
+
+.asphatl-home img {
+    object-fit: cover;
+    width: 300px;
+    border-radius: 10px;
+    border: 1px solid white;
+}
+
+.text-home {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 15px;
+}
+
+.text-home p {
+    width: 450px;
+}
+
+.share-home {
+    display: flex;
+    justify-content: center;
+    border: 1px solid white;
+    align-items: center; 
+    gap: 35px;
+    width: 600px;
+    margin: auto;
+    padding: 35px 35px;
+    border-radius: 5px;
+}
+
+.share-home div{
+    color: white;
+}
+
+.share-home a {
+    border: 1px solid white;
+    width: 180px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.share-home a:hover {
+    background-color: white;
+    color: #ff007b;
+    transition: 0.5s ease;
+}
+
+/* products */
+
+.container-title{
+    background-image: url('./Assets/banner-products.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+
+#news-banner {
+    background-image: url('./Assets/news-banner.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.title {
+    text-align: center;
+    margin: 30px 0;
+    font-size: 30px;
+    color: white;
+}
+
+.container-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.card {
+    display: flex;
+    border: 1px solid white;
+    height: 200px;
+    width: 300px;
+    justify-content: start;
+    align-items: end;
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px;
+}
+
+.card:hover {
+    cursor: pointer;
+    border-radius: 3px solid white;
+}
+
+.card h3 {
+    padding-left: 20px;
+    padding-bottom: 15px;
+    color: white;
+}
+
+#s1 {
+    background-image: url('./Assets/products/s/2018-McLaren-P1-GTR-Senna-001-1080.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+#s2 {
+    background-image: url('./Assets/products/s/2019-Porsche-935-005-1080.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+#s3 {
+    background-image: url('./Assets/products/s/2022-Ferrari-296-GTB-002-1080.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+#s4 {
+    background-image: url('./Assets/products/s/2023-Lamborghini-Huracan-STO-Time-Chaser-111100-005-1080.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+#a1 {
+    background-image: url('./Assets/products/a/2013-BMW-M3-Frozen-Edition-003-1080.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+#a2 {
+    background-image: url('./Assets/products/a/2023-Caterham-Project-V-Concept-001-1080.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+#a3 {
+    background-image: url('./Assets/products/a/2023-Cupra-DarkRebel-Concept-001-1080.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+#a4 {
+    background-image: url('./Assets/products/a/2023-Dodge-Challenger-SRT-Demon-170-001-1080.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+#b1 {
+    background-image: url('./Assets/products/b/2023-Mercedes-AMG-C63-S-E-Performance-011-1080.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+#b2 {
+    background-image: url('./Assets/products/b/2024-Audi-RS4-Avant-25-Years-Edition-005-1080.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+#b3 {
+    background-image: url('./Assets/products/b/2024-Subaru-BRZ-tS-003-1080.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+#b4 {
+    background-image: url('./Assets/products/b/2025-Ford-Mustang-GTD-001-1080.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+#c1 {
+    background-image: url('./Assets/products/c/2010-Honda-HSV-GT-001-1080.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+#c2 {
+    background-image: url('./Assets/products/c/2021-Jeep-Wrangler-Rubicon-392-001-1080.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+#c3 {
+    background-image: url('./Assets/products/c/2022-Bentley-Continental-GT-Speed-004-1080.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+#c4 {
+    background-image: url('./Assets/products/c/2025-Lancia-Ypsilon-HF-003-1080.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+#d1 {
+    background-image: url('./Assets/products/d/2015-Mitsubishi-Lancer-Evolution-X-Final-Edition-009-1080.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+#d2 {
+    background-image: url('./Assets/products/d/2017-Mazda-MX-5-RF-001-1080.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+#d3 {
+    background-image: url('./Assets/products/d/2020-Rezvani-Hercules-6x6-006-1080.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+#d4 {
+    background-image: url('./Assets/products/d/2022-Land-Rover-Defender-Works-V8-Trophy-II-002-1080.jpg');
+    background-position: center;
+    background-size: cover;
+}
+
+
+/* news */
+
+.news-card {
+    display: flex;
+    padding: 0px;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 1000px;
+    margin: auto;
+    margin-top: 50px;
+    border: 1px solid white;
+    border-radius: 10px;
+}
+
+.news-card .image-news{
+    width: 500px;
+}
+
+.news-card .image-news img{
+    width: 500px;
+    border-radius: 10px;
+}
+
+.news-text {
+    color: white;
+}
+
+.news-text p{
+    text-align: justify;
+    padding-right: 10px;
+}
+
+/* esport */
+
+.info {
+    background-image: url('./Assets/esport/banner.jpg');
+    display: flex;
+    flex-direction: column;
+    height: 500px;
+    background-size: cover;
+    background-position: center;
+    justify-content: end;
+    padding-left: 60px;
+    padding-bottom: 60px;
+    font-size: 20px;
+}
+
+#text-info {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.card-info {
+    display: flex;
+    gap: 50px;
+}
+
+.content {
+    border: 1px solid white;
+    padding: 10px 15px;
+    width: 100px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+}
+
+.content:hover {
+    background-color: #ff007b;
+}
+
+.content h1, span {
+    color: white;
+}
+
+.video-as {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.video-as video{
+    width: 800px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.sponsor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+/* subcription */
+
+.form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.form .normal {
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.form .normal span {
+    color: white;
+}
+
+.form .normal input {
+    width: 500px;
+    height: 30px;
+    padding: 2px 10px;
+    border-radius: 5px;
+    border: 1px solid white;
+    cursor: pointer;
+}
+
+.select-option {
+    display: flex;
+    flex-direction: column;
+}
+
+.select-option span {
+    color: white;
+}
+
+.select-option select{
+    /* background-color: red; */
+    width: 523px;
+    height: 40px;
+    padding: 2px 10px;
+    border: 1px solid white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.form #radio {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: start; */
+    align-items: start;
+}
+
+.form #radio span {
+    color: white;
+    width: 523px;
+}
+
+.form #radio #radio-in input {
+    cursor: pointer;
+}
+
+.form #radio #radio-in label {
+    color: white;
+}
+
+.form #checkbox {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.form #checkbox span {
+    color: white;
+}
+
+.form #checkbox input {
+    width: 15px;
+    height: 15px;
+    cursor: pointer;
+}
+
+.form .button-submit button {
+    padding: 10px 25px;
+    border-radius: 5px;
+    border: 1px solid white;
+    cursor: pointer;
+    margin-top: 20px;
+    background-color: white;
+    cursor: pointer;
+}
+
+.form .button-submit button:hover {
+    background-color: #ff007b;
+    transition: 0.5s ease;
+    color: white;
+}
+
+
+
+
+/* footer */
+
+footer {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    height: 150px;
+    margin-top: 100px;
+    background-image: url('./Assets/pink-car.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+footer .top {
+    display: flex;
+    gap: 50px;
+    height: 150px;
+    justify-content: center;
+    align-items: center;
+}
+
+footer .top a {
+    font-size: 20px;
+    text-decoration: none;
+    color: white;
+}
+
+footer .top a:hover{
+    color: #ff007b;
+}
+
+footer .bottom {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    align-items: end;
+    height: 200px;
+    color: white;
+}
+
+@media (max-width : 1160px) {
+
+    /* news */
+
+    .news-card {
+        display: flex;
+        flex-direction: column;
+        padding: 0px;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        width: 500px;
+        margin: auto;
+        margin-top: 50px;
+        border-radius: 10px;
+    }
+
+}
+
+@media (max-width : 954px) {
+
+    /* home */
+    .asphatl-home img {
+        object-fit: cover;
+        width: 400px;
+        border-radius: 10px;
+        border: 1px solid white;
+    }
+
+    .asphatl-home {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 30px;
+        margin: 30px 30px;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+@media (max-width : 768px) {
+    #navbar {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        position: fixed;
+        top: 0;
+        right: -315px;
+        height: 100vh;
+        width: 300px;
+        background-color: #ff007b;
+        box-shadow: 0 40px 60px rgba(0, 0, 0, 0.1);
+        padding: 80px 0 0 10px;
+        transition: 0.3s;
+    }
+
+    #navbar.active{
+        right: 0px;
+    }
+
+    #navbar li{
+        margin-bottom: 25px;
+    }
+
+    #mobile {
+        display: flex;
+        align-items: center;
+    }
+
+    #mobile i{
+        color: #1a1a1a;
+        font: 24px;
+        padding-left: 20px;
+    }
+
+    #close{
+        display: initial;
+        position: absolute;
+        top: 30px;
+        left: 30px;
+        color: #222;
+        font-size: 24px;
+    }
+
+    /* home */
+
+    .button-container {
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        margin-top: 10px;
+        margin-left: 0px;
+        margin-bottom: 30px;
+    }
+
+    .button-container a {
+        padding: 15px 30px;
+        text-decoration: none;
+        color: white;
+        border: 1px solid white;
+        border-radius: 2px;
+        width: 70px;
+        text-align: center;
+    }
+
+    .asphatl-home img {
+        width: 250px;
+        border-radius: 10px;
+    }
+
+    .container h1 {
+        color: white;
+        margin: 10px 0;
+        font-size: 30px;
+        /* margin-left: 60px; */
+    }
+
+    .container p {
+        color: white;
+        margin-bottom: 20px;
+        font-size: 15px;
+        margin-left: 0px;
+    }
+
+    .asphatl-home {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 30px;
+        margin: 30px 30px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .text-home h1 {
+        text-align: center;
+    }
+
+    .text-home p {
+        text-align: justify;
+        width: 300px;
+    }
+
+    .share-home {
+        display: flex;
+        justify-content: center;
+        border: 1px solid white;
+        align-items: center;
+        gap: 35px;
+        width: 250px;
+        margin: auto;
+        padding: 35px 35px;
+        border-radius: 5px;
+        flex-direction: column;
+    }
+
+    .share-home h1 {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .share-home p {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .share-home a {
+        border: 1px solid white;
+        width: 180px;
+        height: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        font-size: 10px;
+        text-align: center;
+    }
+
+    /* products */
+
+    .container-card {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        margin-top: 15px;
+    }
+
+    /* news */
+
+    .news-card .image-news {
+        width: 300px;
+    }
+
+    .news-card .image-news img {
+        width: 300px;
+        border-radius: 10px;
+    }
+
+    .news-card {
+        display: flex;
+        flex-direction: column;
+        padding: 0px;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        width: 300px;
+        margin: auto;
+        margin-top: 50px;
+        border-radius: 10px;
+    }
+
+    /* esport */
+
+    .video-as video {
+        width: 500px;
+        border-radius: 10px;
+        margin-bottom: 30px;
+    }
+
+    /* footer */
+
+    footer .top {
+        /* background-color: red; */
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        height: 80px;
+        justify-content: center;
+        align-items: center;
+        margin-top: 10px;
+    }
+
+    footer .top a {
+        font-size: 15px;
+        text-decoration: none;
+        color: white;
+    }
+
+    footer .bottom {
+        /* background-color: red; */
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        align-items: center;
+        height: 100px;
+        color: white;
+        font-size: 10px;
+
+    }
+}
+
+@media (max-width : 621px) {
+
+    /* home */
+
+    .button-container {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 10px;
+        margin-left: 0px;
+        margin-bottom: 30px;
+    }
+
+    /* esport */
+
+    .content h1, span {
+        color: white;
+        font-size: 15px;
+    }
+
+    .content {
+        border: 1px solid white;
+        padding: 10px 15px;
+        width: 80px;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        justify-content: center;
+    }
+
+    .info {
+        background-image: url('./Assets/esport/banner.jpg');
+        display: flex;
+        flex-direction: column;
+        height: 600px;
+        background-size: cover;
+        background-position: center;
+        justify-content: end;
+        padding-left: 20px;
+        padding-bottom: 60px;
+        padding-right: 20px;
+        font-size: 20px;
+    }
+
+    .title {
+        text-align: center;
+        margin: 30px 0;
+        font-size: 20px;
+        color: white;
+    }
+
+    /* esport */
+    .video-as video {
+        width: 300px;
+        border-radius: 10px;
+        margin-bottom: 30px;
+    }
+
+    .card-info {
+        display: flex;
+        gap: 50px;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-content: flex-start;
+    }
+
+    .sponsor {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .sponsor a img {
+        width: 50%;
+    }
+
+    /* subscription */
+
+    .form .normal input {
+        width: 250px;
+        height: 30px;
+        padding: 2px 10px;
+        border-radius: 5px;
+        border: 1px solid white;
+        cursor: pointer;
+    }
+
+    .select-option select {
+        /* background-color: red; */
+        width: 271px;
+        height: 40px;
+        padding: 2px 10px;
+        border: 1px solid white;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    .form #radio span {
+        color: white;
+        width: 271px;
+    }
+}

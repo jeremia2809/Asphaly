@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Asphatl 9</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=Freeman&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <section id="header">
+      <a href="../index.html"><img src="../Assets/Logo.png" alt="asphatl" /></a>
+
+      <div>
+        <ul id="navbar">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="./products.html">Products</a></li>
+          <li><a href="./news.html">News</a></li>
+          <li><a href="./esport.html">Esport</a></li>
+          <li><a class="active" href="./subscription.html">Subscription</a></li>
+          <a href="#" id="close"><img src="../Assets/x.png" alt="" /></a>
+        </ul>
+      </div>
+
+      <div id="mobile">
+        <i id="bar"><img src="../Assets/list.png" alt="" /></i>
+      </div>
+    </section>
+
+    <div class="title">
+      <h1>Subscription Form</h1>
+    </div>
+
+    <div class="form">
+      <div class="normal">
+        <span>Name</span>
+        <input type="text" id="name" placeholder="Name" />
+      </div>
+
+      <div class="normal">
+        <span>Email</span>
+        <input type="email" id="email" placeholder="Email" />
+      </div>
+
+      <div class="normal">
+        <span>Date of Birth</span>
+        <input type="date" id="dob" />
+      </div>
+
+      <div class="select-option">
+        <span>Gender</span>
+        <select id="gender">
+          <option value="">Select Gender</option>
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+        </select>
+      </div>
+
+      <div id="radio">
+        <span>Status</span>
+        <div id="radio-in">
+          <input type="radio" name="status" id="creator" value="creator" />
+          <label for="creator">Content Creator</label>
+        </div>
+        <div id="radio-in">
+          <input type="radio" name="status" id="viewer" value="viewer" />
+          <label for="viewer">Viewer</label>
+        </div>
+      </div>
+
+      <div id="checkbox">
+        <input type="checkbox" id="terms" />
+        <span>Agree to terms and conditions</span>
+      </div>
+
+      <div class="button-submit">
+        <button onclick="validateForm()">Submit</button>
+      </div>
+    </div>
+
+    <footer>
+      <div class="top">
+        <a href="">Contact</a>
+        <a href="">Careers</a>
+        <a href="">Community</a>
+      </div>
+      <div class="bottom">
+        <h3>Asphatl 9 : Rejends</h3>
+        <h3>Indonesia</h3>
+        <h3>Copyright Reserved</h3>
+      </div>
+    </footer>
+
+    <script src="../script.js"></script>
+  </body>
+</html>
